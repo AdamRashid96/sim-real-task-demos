@@ -14,14 +14,16 @@ The videos currently live in the `videos/` subfolder. Keep that folder next to `
 - Dishrack
 - Drawer
 - Flip Mug
+- Handoff (`sim included, not tuned yet`)
 - Mug Tree
 - Pour
 - Sweep
 
 ## Coverage summary
 
-- 9 simulation demos
-- 8 matched real-world demos
+- 10 simulation demos
+- 9 matched real-world demos
 - 1 simulation-only task: `blocks.mp4`
+- 1 task that still needs sim tuning: `handoff_sim.mp4`
 
 Open `index.html` in a browser to view the side-by-side write-up.
